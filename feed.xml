@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Små sagor för snälla barn</title>
+  <link>https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/</link>
+  <atom:link href="https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Korta, lugna sagor för barn 6 till 10 år om vänskap, vänlighet och smart tänkande. Varje avsnitt är en hel saga.</description>
+  <language>sv</language>
+  <lastBuildDate>Sun, 06 Dec 2026 11:26:01 +0000</lastBuildDate>
+  <itunes:author>Little Stories for Good Kids</itunes:author>
+  <itunes:owner>
+    <itunes:name>Little Stories for Good Kids</itunes:name>
+    <itunes:email>merinaz.tajik@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/cover.jpg"/>
+  <image><url>https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/cover.jpg</url><title>Små sagor för snälla barn</title><link>https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/</link></image>
+  <itunes:category text="Kids &amp; Family">
+    <itunes:category text="Stories"/>
+  </itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <podcast:guid>63b5b242-d6a2-5ac0-b481-2799e9b1747e</podcast:guid>
+  <item>
+    <title>Den smarta schakalen</title>
+    <description>När en listig orm skrämmer kråkans ungar visar en klok schakal kråkan hur hon kan använda knepet i stället för styrkan. En lugn saga för barn 6 till 10 år om vänskap, mod och smart tänkande.</description>
+    <guid isPermaLink="false">c60117cd-b97d-4ef1-aff8-78b16ea129d2</guid>
+    <pubDate>Sun, 06 Dec 2026 11:26:01 +0000</pubDate>
+    <enclosure url="https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/episodes/clever-jackal.mp3" length="3763317" type="audio/mpeg"/>
+    <itunes:duration>314</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:image href="https://little-stories-for-good-kids-podcasts.github.io/podcast-sv/episodes/clever-jackal.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
